@@ -1,0 +1,10 @@
+# Secrets — never upload
+.env
+
+# Virtual environment (Railway installs packages itself from requirements.txt)
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
